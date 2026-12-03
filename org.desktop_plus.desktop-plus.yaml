@@ -53,7 +53,7 @@ modules:
         # Use predownloaded dugite-native
         TMPDIR: /run/build/desktop-plus/flatpak-node/tmp
         XDG_CACHE_HOME: /run/build/desktop-plus/flatpak-node/cache
-        APP_VERSION: 3.7.1.0
+        APP_VERSION: 3.7.2.0
     build-commands:
       - ln -s $XDG_CACHE_HOME/node-gyp $HOME/.electron-gyp
       - npm ci
@@ -76,8 +76,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/desktop-plus/desktop-plus.git
-        tag: v3.7.1.0
-        commit: 64cf8565bcc077fd5bc5a047e9c66fb5acbd0110
+        tag: v3.7.2.0
+        commit: d7badd2e7ef2523926860bf081da8329773c9a31
       - type: file
         path: obfuscated-creds.sh
       - generated-sources.json
