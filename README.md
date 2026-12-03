@@ -1,7 +1,7 @@
 Flatpak manifest for Desktop Plus app
 =======================================
 
-This repository contains the files to create a Flatpak version of [Desktop Plus](https://github.com/desktop-plus/desktop-plus), a GitHub Desktop fork with advanced functionality and Bitbucket integration.
+This repository contains the files to create a Flatpak version of [Desktop Plus](https://github.com/desktop-plus/desktop-plus), a GitHub Desktop fork with advanced functionality for power users.
 
 Keep in mind that this NOT the official GitHub Desktop app and I am not affiliated with GitHub in any way.
 
